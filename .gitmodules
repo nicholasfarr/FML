@@ -1,0 +1,3 @@
+[submodule "Lectures"]
+	path = Lectures
+	url = https://github.com/UF-EEL5840-EEE4773-Fall-2025/Lectures.git

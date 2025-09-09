@@ -1,0 +1,4 @@
+{
+    "python.defaultInterpreterPath": "/opt/anaconda3/envs/fml/bin/python",
+    "jupyter.kernelPickerType": "Insiders"  // keeps the picker obvious
+  }
